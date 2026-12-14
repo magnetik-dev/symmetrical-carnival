@@ -1,0 +1,402 @@
+[
+  {
+    "query": "For visualizing data in a concise and visually impactful manner, the best tool is:",
+    "response": "Gauges"
+  },
+  {
+    "query": "KPIs are significant in data analysis because they:",
+    "response": "Highlight crucial metrics"
+  },
+  {
+    "query": "Integrating R for data visualization is beneficial for:",
+    "response": "Exploring various visual options"
+  },
+  {
+    "query": "For data representation, R offers:",
+    "response": "A wide range of visual options"
+  },
+  {
+    "query": "To automatically create a direct link to activities in Moodle using a third-party content platform, you need to:",
+    "response": "Use a dedicated Moodle plugin"
+  },
+  {
+    "query": "In data analysis, KPIs serve to:",
+    "response": "Effectively communicate key metrics"
+  },
+  {
+    "query": "The significance of KPIs lies in their ability to:",
+    "response": "Communicate key metrics effectively"
+  },
+  {
+    "query": "When exploring data, to include or exclude matrix elements means to:",
+    "response": "Add or remove data from the visualization"
+  },
+  {
+    "query": "Performance benchmarks in data analysis tools are set to:",
+    "response": "Ensure efficient data processing"
+  },
+  {
+    "query": "Expanding all down one level in the hierarchy is done to:",
+    "response": "Visualize specific chart details"
+  },
+  {
+    "query": "The use of API endpoints in data integration is to:",
+    "response": "Facilitate communication between platforms"
+  },
+  {
+    "query": "The primary goal of expanding all levels in a matrix for comprehensive data analysis is to:",
+    "response": "Enable thorough data examination"
+  },
+  {
+    "query": "What is the purpose of drilling up in data analysis?",
+    "response": "To return to a more general view of data"
+  },
+  {
+    "query": "When expanding all levels in a matrix, what is the primary goal?",
+    "response": "To provide a comprehensive analysis"
+  },
+  {
+    "query": "Integrating infographics into map visualizations in Power BI Desktop is done to:",
+    "response": "Provide additional informative content in a visually engaging manner"
+  },
+  {
+    "query": "The primary purpose of adjusting map display settings in Power BI Desktop is to:",
+    "response": "Enhance the clarity and relevance of the displayed data"
+  },
+  {
+    "query": "Which map visualization option allows for the representation of data density on a geographical map in Power BI?",
+    "response": "Filled map"
+  },
+  {
+    "query": "The concept of cross-filtering in map visualizations is applied to:",
+    "response": "Enhance data exploration and interactivity between visuals"
+  },
+  {
+    "query": "To navigate the basic functionalities and features of Bing Maps in Power BI, you should start with:",
+    "response": "Exploring visualization options"
+  },
+  {
+    "query": "Cross-filtering in map visualizations enhances data exploration by:",
+    "response": "Allowing users to focus on specific data points through other visuals"
+  },
+  {
+    "query": "A key filtering tip for optimal data analysis is to:",
+    "response": "Focus on user-friendly approaches"
+  },
+  {
+    "query": "The impact of filters on visualizations includes:",
+    "response": "Enhancing the relevance and clarity of visual data"
+  },
+  {
+    "query": "Which map visualization option allows for the representation of data density on a geographical map in Power BI?",
+    "response": "Filled map"
+  },
+  {
+    "query": "How can you revert from advanced text filters to basic filtering?",
+    "response": "By clearing the advanced filters"
+  },
+  {
+    "query": "Reusing filter fields across different visualizations helps in:",
+    "response": "Consistency and efficiency in data analysis"
+  },
+  {
+    "query": "Creating and interpreting filled maps in Power BI Desktop is essential for:",
+    "response": "Visualizing data density and categorical differences across geographical areas effectively"
+  },
+  {
+    "query": "How can custom visuals be integrated as slicers?",
+    "response": "By enhancing customization and unique data interaction experiences"
+  },
+  {
+    "query": "What does specifying visual interactions between different elements achieve?",
+    "response": "Enables focused analysis by highlighting relationships and impacts among data elements"
+  },
+  {
+    "query": "What makes timeline slicers particularly useful for reports?",
+    "response": "They provide an intuitive method for users to filter data across time periods, enhancing temporal data analysis"
+  },
+  {
+    "query": "What is the advantage of applying slicer orientation settings?",
+    "response": "Allowing for better layout and user experience by adjusting how slicer items are displayed"
+  },
+  {
+    "query": "How does cross-filtering specifically benefit bubble charts?",
+    "response": "By enabling interactive analysis and insight discovery into data proportions and relationships"
+  },
+  {
+    "query": "What role do date slicers play in analyzing time-based data?",
+    "response": "They provide a dynamic way to filter and analyze data within specific time periods"
+  },
+  {
+    "query": "What consideration is important for adjusting visuals to suit the mobile layout of dashboards?",
+    "response": "Both ensuring readability and maintaining functionality"
+  },
+  {
+    "query": "Why is aligning visuals horizontally and vertically important in dashboards?",
+    "response": "To achieve a cohesive layout"
+  },
+  {
+    "query": "What is crucial when incorporating images into dashboards?",
+    "response": "Both choosing the right size and eliminating unnecessary images"
+  },
+  {
+    "query": "How can text boxes be effectively moved and formatted within dashboards?",
+    "response": "All of the answers are correct"
+  },
+  {
+    "query": "How can hyperlinks be effectively integrated and managed within dashboards?",
+    "response": "Through the Insert Ribbon"
+  },
+  {
+    "query": "How can visual effects enhance shapes in dashboards?",
+    "response": "All of the answers are correct"
+  },
+  {
+    "query": "To rearrange the order of pages within a Power BI report, you should:",
+    "response": "Drag and drop the page tabs into the desired order"
+  },
+  {
+    "query": "Creating and applying templates in Power BI helps to:",
+    "response": "Speed up the report creation process"
+  },
+  {
+    "query": "An effectively structured source page for drill-through in Power BI should:",
+    "response": "Be clear and focused to guide users appropriately"
+  },
+  {
+    "query": "Advanced drill-through scenarios may include:",
+    "response": "Multiple levels of detail, allowing for a more granular data exploration"
+  },
+  {
+    "query": "Drill-through capabilities across different Power BI files are recognized for:",
+    "response": "Enabling a comprehensive analysis across separate reports"
+  },
+  {
+    "query": "In Power BI, drill-through functionality enhances data analysis by allowing:",
+    "response": "Navigation from general to more specific data"
+  },
+  {
+    "query": "The benefits of using images and shapes for interactive actions include:",
+    "response": "Enhancing report interactivity and visual engagement"
+  },
+  {
+    "query": "Changing the type of buttons in Power BI affects:",
+    "response": "User interactions and experiences"
+  },
+  {
+    "query": "Modifying bookmark parameters allows users to:",
+    "response": "Save changes to the report layout"
+  },
+  {
+    "query": "The benefits of grouping items in the Selection Pane include:",
+    "response": "Efficient management and organization"
+  },
+  {
+    "query": "The back button in Power BI is important for:",
+    "response": "Facilitating easy navigation back to previous views"
+  },
+  {
+    "query": "The functionality of buttons for page navigation in Power BI is to:",
+    "response": "Simplify the movement between report pages"
+  },
+  {
+    "query": "Which method is NOT used to add visuals to a Power BI report?",
+    "response": "Using Python scripts"
+  },
+  {
+    "query": "What is the best practice for utilizing the Fields Pane for managing data fields?",
+    "response": "Consistent use of search functionality"
+  },
+  {
+    "query": "Which statement is true about creating basic visuals in Power BI Desktop?",
+    "response": "It can be done by anyone with basic understanding of Power BI."
+  },
+  {
+    "query": "What is the significance of using Report View in Power BI?",
+    "response": "To create and customize visuals"
+  },
+  {
+    "query": "What is the purpose of the Visualizations Pane in Power BI Desktop?",
+    "response": "To select and customize visuals"
+  },
+  {
+    "query": "How do you duplicate a visual in Power BI Desktop?",
+    "response": "Right-click the visual and select \"Duplicate\" and Press Ctrl + D with the visual selected"
+  },
+  {
+    "query": "How can you adjust the position of visuals for optimal dashboard design in Power BI?",
+    "response": "All answers are correct"
+  },
+  {
+    "query": "How do you effectively search for and locate specific fields in the Fields Pane?",
+    "response": "Using the search function"
+  },
+  {
+    "query": "What does setting another column as the hyperlink source achieve?",
+    "response": "Allows for navigation to specified links directly from the table"
+  },
+  {
+    "query": "What is a crucial consideration when exporting data from a visualization?",
+    "response": "Selecting the appropriate export options for the desired output format"
+  },
+  {
+    "query": "What is the result of renaming fields within a table?",
+    "response": "Improved clarity and consistency"
+  },
+  {
+    "query": "Why is applying formatting to total rows beneficial?",
+    "response": "It helps them stand out for quick reference."
+  },
+  {
+    "query": "What is achieved by resetting all formatting applied to a table?",
+    "response": "Reversion to default settings for a fresh start"
+  },
+  {
+    "query": "How does sorting data within tables based on specific columns benefit data management?",
+    "response": "It improves data visualization and retrieval."
+  },
+  {
+    "query": "How can the significance of colour references enhance data interpretation?",
+    "response": "By providing intuitive cues about data categories or values"
+  },
+  {
+    "query": "Why is sorted data important for analysis and interpretation?",
+    "response": "Sorted data helps in identifying trends, patterns, and outliers more easily."
+  },
+  {
+    "query": "How can formatting techniques transform the appearance of matrices?",
+    "response": "By improving clarity, readability, and visual impact"
+  },
+  {
+    "query": "How do you represent row hierarchies in matrices?",
+    "response": "By using separate columns for each hierarchy level"
+  },
+  {
+    "query": "How can you manipulate matrices to add or remove subtotals?",
+    "response": "By applying or removing specific aggregation functions"
+  },
+  {
+    "query": "How do matrices facilitate the effective visualization and interpretation of source data?",
+    "response": "By organizing data into a coherent structure that highlights relationships and patterns"
+  },
+  {
+    "query": "How does matrix format assist in data interpretation?",
+    "response": "By providing a clear, organized structure for analyzing relationships and patterns"
+  },
+  {
+    "query": "How can you customize and format drill-down icons in matrices?",
+    "response": "By changing their appearance and functionality to improve user interaction"
+  },
+  {
+    "query": "How do multirow cards differ from single data point cards?",
+    "response": "They combine multiple data points"
+  },
+  {
+    "query": "Which element is NOT customizable in card visualizations?",
+    "response": "The primary data source code"
+  },
+  {
+    "query": "In which scenario are card visuals most effective?",
+    "response": "For summarizing and highlighting key data insights"
+  },
+  {
+    "query": "Which aspect is crucial for improving readability in multirow cards?",
+    "response": "Customizing spacing, alignment, and styling"
+  },
+  {
+    "query": "Which element is NOT customizable in card visualizations?",
+    "response": "The primary data source code"
+  },
+  {
+    "query": "How can navigation options enhance the user experience with card visuals?",
+    "response": "Through enabling detailed exploration within and across visuals"
+  },
+  {
+    "query": "In card visualization, what does customizing the spacing and alignment improve?",
+    "response": "Readability and visual appeal"
+  },
+  {
+    "query": "What is a key feature of a column chart?",
+    "response": "It visualizes data in vertical bars."
+  },
+  {
+    "query": "How do you customize the colour of a pie chart in Power BI Desktop?",
+    "response": "Through the \"Format\" pane"
+  },
+  {
+    "query": "How can a column chart be customized in Power BI Desktop?",
+    "response": "By adjusting its colour and adding labels"
+  },
+  {
+    "query": "What is the benefit of using custom labels on charts in Power BI?",
+    "response": "They can improve data understanding and context."
+  },
+  {
+    "query": "Which chart type would you use to visualize data progression through stages?",
+    "response": "Funnel Chart"
+  },
+  {
+    "query": "When including detailed data within charts, what should you avoid?",
+    "response": "Overwhelming the audience with too much detail"
+  },
+  {
+    "query": "What does resizing a chart in Power BI Desktop affect?",
+    "response": "The visual representation of data"
+  },
+  {
+    "query": "Trellis charts aid in:",
+    "response": "Displaying multiple datasets for direct comparison"
+  },
+  {
+    "query": "When are line and clustered column charts most effective?",
+    "response": "When comparing multiple categories with a trend over time"
+  },
+  {
+    "query": "Trellis charts are particularly useful for:",
+    "response": "Comparing multiple data sets side by side"
+  },
+  {
+    "query": "In data visualization, playback over time facilitates:",
+    "response": "Dynamic illustration of data evolution"
+  },
+  {
+    "query": "The significance of applying advanced features like symmetry shading in scatter charts is to:",
+    "response": "Enhance the visual representation and comprehension of data"
+  },
+  {
+    "query": "What does the creation of dynamic charts involve?",
+    "response": "Automatic updates to reflect data over time"
+  },
+  {
+    "query": "Ribbon charts efficiently convey:",
+    "response": "Evolution in data rankings"
+  },
+  {
+    "query": "A chart's background modification is primarily done for:",
+    "response": "Improving readability"
+  },
+  {
+    "query": "Series labels in charts are crucial for:",
+    "response": "Conveying information about data series"
+  },
+  {
+    "query": "What is the benefit of applying chart borders?",
+    "response": "Enhancing aesthetics"
+  },
+  {
+    "query": "The aspect ratio of a chart is adjusted to:",
+    "response": "Improve visual accuracy of data representation"
+  },
+  {
+    "query": "What formatting is specific to Line charts?",
+    "response": "Line thickness and style"
+  },
+  {
+    "query": "How can you differentiate between chart formatting styles?",
+    "response": "All other answers are correct"
+  },
+  {
+    "query": "What effect does modifying the chart background have?",
+    "response": "Enhances readability"
+  }
+]
