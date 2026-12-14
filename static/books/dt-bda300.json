@@ -658,5 +658,181 @@
   {
     "query": "What can sensors collect data from?",
     "response": "A large number of things"
+  },
+  {
+    "query": "What algorithms are used to extract knowledge from text collections in text mining?",
+    "response": "Classification, clustering, association, and sequence discovery"
+  },
+  {
+    "query": "What is web content mining?",
+    "response": "The automatic extraction of useful information from web pages"
+  },
+  {
+    "query": "What is critical event processing?",
+    "response": "The process of capturing, tracking, and analyzing streams of data to detect certain events"
+  },
+  {
+    "query": "What is the purpose of developing mobile apps for innovative analytics applications?",
+    "response": "To enable consumers to benefit directly from location-based analytics"
+  },
+  {
+    "query": "What is cloud computing?",
+    "response": "The process of using software, hardware, platforms, and infrastructure, all on a service-subscription basis"
+  },
+  {
+    "query": "What is perpetual analytics?",
+    "response": "The process of evaluating every incoming observation against all prior observations"
+  },
+  {
+    "query": "What is data stream mining?",
+    "response": "The process of extracting novel patterns and knowledge structures from continuous data records"
+  },
+  {
+    "query": "What is the main advantage of virtual personal assistants?",
+    "response": "They are always available"
+  },
+  {
+    "query": "What AI technologies are used by recommenders to provide personalized recommendations?",
+    "response": "Machine learning, natural language processing, deep learning, and fuzzy logic"
+  },
+  {
+    "query": "What is the purpose of the knowledge acquisition component in expert systems?",
+    "response": "To acquire knowledge from experts"
+  },
+  {
+    "query": "What do classical expert systems use to represent knowledge and generate answers to users' questions?",
+    "response": "Business rules"
+  },
+  {
+    "query": "What do chatbots contain?",
+    "response": "A knowledge base and a natural language interface"
+  },
+  {
+    "query": "What is the purpose of the knowledge base component in expert systems?",
+    "response": "To represent knowledge"
+  },
+  {
+    "query": "With which messaging systems do chatbots work very well?",
+    "response": "Facebook Messenger and WeChat"
+  },
+  {
+    "query": "What are the two main components of a chatbot?",
+    "response": "A knowledge base and a natural language interface"
+  },
+  {
+    "query": "What does IoT stand for?",
+    "response": "Internet of Things"
+  },
+  {
+    "query": "What kind of efforts are needed to connect the IoT with other IT systems?",
+    "response": "Major efforts are needed"
+  },
+  {
+    "query": "What should be considered when implementing alternatives?",
+    "response": "Both multiple goals and sensitivity-analysis issues"
+  },
+  {
+    "query": "What is a major concern regarding AI?",
+    "response": "Its potential for destruction"
+  },
+  {
+    "query": "What is the most useful AI technology currently?",
+    "response": "Machine learning"
+  },
+  {
+    "query": "What types of decision making are fully automated by using AI?",
+    "response": "Some types of decision making"
+  },
+  {
+    "query": "What advantage does AI have over human expertise in rural and remote areas?",
+    "response": "AI can work in rural and remote areas"
+  },
+  {
+    "query": "What is the aim of artificial intelligence?",
+    "response": "To make machines perform tasks just like humans"
+  },
+  {
+    "query": "What types of data sources can be used for data mining?",
+    "response": "Both data in data warehouses and simple flat files"
+  },
+  {
+    "query": "What is the purpose of classification methods in data mining?",
+    "response": "To learn from previous examples"
+  },
+  {
+    "query": "What is the importance of data preprocessing in data mining?",
+    "response": "It leads to good decisions"
+  },
+  {
+    "query": "What are some of the methods used to assess the variable importance of data mining models?",
+    "response": "Model type specific, model type agnostic, and bootstrapping"
+  },
+  {
+    "query": "What must a data mining project follow to be successful?",
+    "response": "A systematic project management process"
+  },
+  {
+    "query": "How are association rules assessed?",
+    "response": "Based on their support and confidence measures"
+  },
+  {
+    "query": "What is the purpose of CRISP-DM?",
+    "response": "To provide a systematic and orderly way to conduct data mining projects"
+  },
+  {
+    "query": "How is knowledge stored in an artificial neural network?",
+    "response": "By weight"
+  },
+  {
+    "query": "What is the nearest neighbor algorithm?",
+    "response": "A type of instance-based learning algorithm that defers all computations until the actual prediction"
+  },
+  {
+    "query": "Can the nearest neighbor algorithm be used for both classification- and estimation/regression-type prediction problems?",
+    "response": "Yes"
+  },
+  {
+    "query": "What is the supervised machine-learning method?",
+    "response": "A method that requires the input and output data to be labeled"
+  },
+  {
+    "query": "What is the purpose of neural network architectures in clustering problems?",
+    "response": "To group similar data together"
+  },
+  {
+    "query": "Which ensemble method is a bagging-type, homogeneous, decision treeâ€\"based ensemble method?",
+    "response": "Random forest"
+  },
+  {
+    "query": "What are ensembles?",
+    "response": "Combinations of the outcomes produced by two or more analytics models into a compound output"
+  },
+  {
+    "query": "What does cognitive computing do?",
+    "response": "Finds and synthesizes data from various information sources and weighs the context and conflicting evidence inherent in the data"
+  },
+  {
+    "query": "What are CNNs designed for?",
+    "response": "Computer vision applications"
+  },
+  {
+    "query": "What is cognitive analytics?",
+    "response": "A term that refers to cognitive computingâ€\"branded technology platforms"
+  },
+  {
+    "query": "What is the main disadvantage of classic machine-learning methods?",
+    "response": "Inability to automatically acquire required features"
+  },
+  {
+    "query": "How does deep learning learn from data?",
+    "response": "Through the ability to automatically acquire required features"
+  },
+  {
+    "query": "What is the issue with random weights in the learning process of deep MLP?",
+    "response": "They pose a significant issue in the learning process"
+  },
+  {
+    "query": "What is the purpose of a pooling layer in CNN?",
+    "response": "To reduce the size of the output matrix"
   }
 ]

@@ -46,7 +46,9 @@
     { value: 'dt-bda200', label: 'BDA200 Quizes'},
     { value: 'dt-bda300', label: 'BDA300 Quizes'},
     { value: 'dt-bda400', label: 'BDA400 Quizes'},
-    { value: 'dt-bda500', label: 'BDA500 Quizes'}
+    { value: 'dt-bda500', label: 'BDA500 Quizes'},
+    { value: 'dt-bda600', label: 'BDA600 Quizes'},
+    { value: 'dt-bda700', label: 'BDA700 Quizes'}
   ];
   
   const digitalDesignOptions = [

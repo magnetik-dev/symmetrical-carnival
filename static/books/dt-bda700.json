@@ -1,0 +1,374 @@
+[
+  {
+    "query": "Which command is used to open IPython in interactive mode?",
+    "response": "ipython"
+  },
+  {
+    "query": "Which programming language is known for being Apple's language for developing iOS and macOS apps?",
+    "response": "Swift"
+  },
+  {
+    "query": "Which library provides support for estimations of statistical models, statistical tests, and statistical data exploration?",
+    "response": "StatsModels"
+  },
+  {
+    "query": "What is the ultimate goal of all the learning done by artificial intelligence (AI)?",
+    "response": "To achieve artificial general intelligence"
+  },
+  {
+    "query": "What programming languages are supported by the Jupyter Notebook environment?",
+    "response": "Many programming languages"
+  },
+  {
+    "query": "What are interpreter programs primarily designed for?",
+    "response": "Executing high-level language programs directly"
+  },
+  {
+    "query": "What is the equivalent of 1 terabyte (TB)?",
+    "response": "1000 gigabytes (GB)"
+  },
+  {
+    "query": "What will be the output of the following code snippet? print(\"Display \\\"hi\\\" in quotes\")",
+    "response": "Display \"hi\" in quotes"
+  },
+  {
+    "query": "What happens when you assign an object to a variable in Python?",
+    "response": "The variable's name is associated with the object"
+  },
+  {
+    "query": "Which of the following terms represents the smallest value in a collection of values?",
+    "response": "Minimum"
+  },
+  {
+    "query": "What does the built-in print function do?",
+    "response": "Displays arguments as a line of text"
+  },
+  {
+    "query": "What functional-style programming concept do the \"min\" and \"max\" functions represent?",
+    "response": "Reduction"
+  },
+  {
+    "query": "What does the expression (4 ** 3) ** 2 evaluate to?",
+    "response": "4096"
+  },
+  {
+    "query": "Which operator is used to calculate the remainder of the division of two numbers in Python?",
+    "response": "%"
+  },
+  {
+    "query": "What is the primary purpose of Python's control statements?",
+    "response": "To achieve transfer of control"
+  },
+  {
+    "query": "Which Python module provides functions for calculating mean, median, and mode?",
+    "response": "statistics"
+  },
+  {
+    "query": "What does the indentation in Python code emphasize?",
+    "response": "It emphasizes code readability"
+  },
+  {
+    "query": "What is the result of the expression c += 7 if c is initially 3?",
+    "response": "10"
+  },
+  {
+    "query": "What happens in an off-by-one error related to the range function?",
+    "response": "The loop using range runs one iteration fewer than intended"
+  },
+  {
+    "query": "What's the central idea behind measures of central tendency?",
+    "response": "To find the average value in the dataset"
+  },
+  {
+    "query": "Which statement would follow the completion of a \"while\" loop if it were part of a larger script?",
+    "response": "The next statement in sequence"
+  },
+  {
+    "query": "What does the cube function discussed in the section do?",
+    "response": "It calculates the cube of a given number."
+  },
+  {
+    "query": "Which of the following is an example of calling a method on a string object?",
+    "response": "string.methodName()"
+  },
+  {
+    "query": "What do outliers in a dataset emphasize?",
+    "response": "The values farthest from the mean"
+  },
+  {
+    "query": "What is the scope of a local variable defined inside a function's block?",
+    "response": "It can only be accessed from within the function."
+  },
+  {
+    "query": "What is the purpose of the random module in Python's Standard Library?",
+    "response": "It generates pseudorandom numbers for simulations and games."
+  },
+  {
+    "query": "How are constants like pi and e represented in Python's math module?",
+    "response": "They are capitalized variable names."
+  },
+  {
+    "query": "What is the purpose of creating packages in Python?",
+    "response": "To organize a large library's functionality into smaller subsets"
+  },
+  {
+    "query": "What will happen if you try to call the pop method on an empty list?",
+    "response": "An IndexError will be raised"
+  },
+  {
+    "query": "In snippet [13], what does the fontsize=11 argument control in the axes.text() function?",
+    "response": "The font size of the bar labels"
+  },
+  {
+    "query": "When unpacking a sequence's elements, what happens if the number of variables on the left of the assignment symbol is not the same as the number of elements in the sequence on the right?",
+    "response": "A ValueError occurs"
+  },
+  {
+    "query": "When both start and end indices are omitted in a slice operation, what does it result in?",
+    "response": "A copy of the entire sequence"
+  },
+  {
+    "query": "What is the purpose of a lambda expression in the context of filtering?",
+    "response": "It defines an anonymous function for a specific condition"
+  },
+  {
+    "query": "Which of the following statements is true about the sort method of a list?",
+    "response": "It modifies the original list and sorts it in ascending order by default"
+  },
+  {
+    "query": "What will be the output of the following code? a_singleton_tuple = ('blue',) print(len(a_singleton_tuple))",
+    "response": "1"
+  },
+  {
+    "query": "Which built-in function returns True if any item in an iterable is True?",
+    "response": "any"
+  },
+  {
+    "query": "Which operator is used to calculate the symmetric difference between two sets?",
+    "response": "^"
+  },
+  {
+    "query": "The operation {10, 20, 30} and {5, 10, 15, 20} results in:",
+    "response": "{10, 20}"
+  },
+  {
+    "query": "What is a set in Python?",
+    "response": "An unordered collection of unique values"
+  },
+  {
+    "query": "Which of the following statements about dictionaries is true according to Python 3.7?",
+    "response": "Dictionary keys are always ordered based on their insertion order"
+  },
+  {
+    "query": "Which operator checks if one set is a proper subset of another?",
+    "response": "<"
+  },
+  {
+    "query": "How do you remove the key-value pair 'III': 3 from the roman_numerals dictionary? roman_numerals = {'I': 1, 'II': 2, 'III': 3, 'V': 5, 'X': 100}",
+    "response": "del roman_numerals['III']"
+  },
+  {
+    "query": "What can be passed as an argument to the update() method to modify multiple key-value pairs simultaneously?",
+    "response": "A dictionary"
+  },
+  {
+    "query": "What are view objects in NumPy also known as?",
+    "response": "Shallow copies"
+  },
+  {
+    "query": "What does the mean method applied to a DataFrame calculate?",
+    "response": "The mean of each column"
+  },
+  {
+    "query": "How does the -n option of %timeit affect the number of iterations within a loop?",
+    "response": "It adjusts the number of iterations within each loop"
+  },
+  {
+    "query": "Which method can be used to create a deep copy of an array's data?",
+    "response": "copy()"
+  },
+  {
+    "query": "How can you transpose the rows and columns of a DataFrame?",
+    "response": "Applying the T attribute"
+  },
+  {
+    "query": "Slicing an array also creates a:",
+    "response": "Shallow copy"
+  },
+  {
+    "query": "How does broadcasting work in NumPy?",
+    "response": "Broadcasting allows performing operations between arrays and scalars as if the scalar was an array with the same shape"
+  },
+  {
+    "query": "How can you access elements of a Series with custom indices?",
+    "response": "Using square brackets containing an index value"
+  },
+  {
+    "query": "What is the default value for the num keyword argument in the linspace function?",
+    "response": "50"
+  },
+  {
+    "query": "Which calculation method ignores the array's shape and uses all elements in the calculation?",
+    "response": "sum()"
+  },
+  {
+    "query": "What is the purpose of using arrays in the context of data analytics?",
+    "response": "To handle compute-intensive operations more efficiently"
+  },
+  {
+    "query": "How can you sort a DataFrame in place, without creating a copy?",
+    "response": "Use the inplace argument with the sort_values method"
+  },
+  {
+    "query": "What does the index attribute of a DataFrame allow you to do?",
+    "response": "Customize row and column indices"
+  },
+  {
+    "query": "Which of the following functions are part of the NumPy universal functions for mathematical operations?",
+    "response": "sin, cos, tan"
+  },
+  {
+    "query": "How can you select the first and third rows from the \"grades\" array?",
+    "response": "grades[[0, 2]]"
+  },
+  {
+    "query": "If you have two arrays of the same shape, how does NumPy perform arithmetic operations between them?",
+    "response": "It performs element-wise operations on each corresponding pair of elements"
+  },
+  {
+    "query": "Which of the following libraries is NOT built on or dependent on NumPy?",
+    "response": "TensorFlow"
+  },
+  {
+    "query": "What is the purpose of the if statement in Python?",
+    "response": "To conditionally execute code based on a condition"
+  },
+  {
+    "query": "Create a Python program that reads a list of numbers from the user, calculates their average, and prints the result.",
+    "response": "This can be done in a single function"
+  },
+  {
+    "query": "What is the purpose of the join() method in Python?",
+    "response": "To concatenate a list of strings"
+  },
+  {
+    "query": "Which method in Python searches for a substring from the end of a string?",
+    "response": "rfind()"
+  },
+  {
+    "query": "What does the {5} quantifier mean in a regular expression like \\d{5}?",
+    "response": "Matches five consecutive digits"
+  },
+  {
+    "query": "What is the purpose of specifying a field width when formatting strings in Python?",
+    "response": "It controls the alignment of the value within the field"
+  },
+  {
+    "query": "In Python string formatting, what character is used to specify left alignment?",
+    "response": "<"
+  },
+  {
+    "query": "How would you format the integer 42 as a binary number using Python string formatting?",
+    "response": "{42:b}"
+  },
+  {
+    "query": "Create a format string that formats a float x with two digits of precision to the right of the decimal point and includes a sign for positive numbers.",
+    "response": "'{x:+.2f}'"
+  },
+  {
+    "query": "What operator is used for concatenating strings in Python?",
+    "response": "+"
+  },
+  {
+    "query": "Given the regular expression \\d{3}-\\d{3}-\\d{4}, what type of data is it designed to match?",
+    "response": "Phone numbers"
+  },
+  {
+    "query": "How can you check if a string ends with a specific substring?",
+    "response": "Use endswith()"
+  },
+  {
+    "query": "What will the result of ','.join(['1', '2', '3', '4', '5']) be?",
+    "response": "'1,2,3,4,5'"
+  },
+  {
+    "query": "Which method is used to remove leading and trailing whitespace from a string in Python?",
+    "response": "strip()"
+  },
+  {
+    "query": "Which of the following is a correct way to center a value in a field in Python string formatting?",
+    "response": "^value"
+  },
+  {
+    "query": "What does the isalnum() string method return True for?",
+    "response": "Strings containing both digits and letters"
+  },
+  {
+    "query": "If you want to split a string into words separated by commas followed by whitespace, which regular expression would you use with the split() function?",
+    "response": ",\\s*"
+  },
+  {
+    "query": "What happens if you use the “remove” function on a non-existent file?",
+    "response": "It raises an exception."
+  },
+  {
+    "query": "What happens if you open a file for writing without specifying a path?",
+    "response": "Python creates a new file in the current folder."
+  },
+  {
+    "query": "What is the primary purpose of closing a file after processing it?",
+    "response": "To allow other programs to access it."
+  },
+  {
+    "query": "What is the process of converting objects to JSON text format called?",
+    "response": "Serialization."
+  },
+  {
+    "query": "Which Python data structure is most similar to JSON arrays?",
+    "response": "Lists."
+  },
+  {
+    "query": "Which statement is true about JSON?",
+    "response": "JSON is a human-readable and computer-readable format."
+  },
+  {
+    "query": "Which method can be used to read an entire text file into a list of strings?",
+    "response": "readlines()"
+  },
+  {
+    "query": "Can exceptions be raised only within try statements?",
+    "response": "No, exceptions can be raised anywhere."
+  },
+  {
+    "query": "In a traceback, what does the bottom of the function call stack represent?",
+    "response": "The first function called."
+  },
+  {
+    "query": "What is the primary risk associated with updating formatted data in a text file?",
+    "response": "Overwriting other data."
+  },
+  {
+    "query": "JSON is commonly used for:",
+    "response": "Representing objects as name-value pairs."
+  },
+  {
+    "query": "What is the purpose of the parentheses in the raise statement?",
+    "response": "They contain the error message."
+  },
+  {
+    "query": "What is the advantage of using the “with” statement for file handling?",
+    "response": "It simplifies resource cleanup."
+  },
+  {
+    "query": "What is the purpose of the else clause in a try-except block?",
+    "response": "To execute code when no exceptions occur."
+  },
+  {
+    "query": "In a try-except-else-finally block, when does the else block execute?",
+    "response": "When there are no exceptions."
+  },
+  {
+    "query": "What is the mode “w” used for when opening a file?",
+    "response": "Writing to the file; creating it if it doesn't exist."
+  }
+]
