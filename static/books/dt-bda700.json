@@ -308,7 +308,7 @@
     "response": ",\\s*"
   },
   {
-    "query": "What happens if you use the \u201cremove\u201d function on a non-existent file?",
+    "query": "What happens if you use the “remove” function on a non-existent file?",
     "response": "It raises an exception."
   },
   {
@@ -356,7 +356,7 @@
     "response": "They contain the error message."
   },
   {
-    "query": "What is the advantage of using the \u201cwith\u201d statement for file handling?",
+    "query": "What is the advantage of using the “with” statement for file handling?",
     "response": "It simplifies resource cleanup."
   },
   {
@@ -368,7 +368,7 @@
     "response": "When there are no exceptions."
   },
   {
-    "query": "What is the mode \u201cw\u201d used for when opening a file?",
+    "query": "What is the mode “w” used for when opening a file?",
     "response": "Writing to the file; creating it if it doesn't exist."
   }
 ]

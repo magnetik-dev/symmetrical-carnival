@@ -88,10 +88,6 @@
     "response": "Enhancing the relevance and clarity of visual data"
   },
   {
-    "query": "Which map visualization option allows for the representation of data density on a geographical map in Power BI?",
-    "response": "Filled map"
-  },
-  {
     "query": "How can you revert from advanced text filters to basic filtering?",
     "response": "By clearing the advanced filters"
   },
@@ -302,10 +298,6 @@
   {
     "query": "Which aspect is crucial for improving readability in multirow cards?",
     "response": "Customizing spacing, alignment, and styling"
-  },
-  {
-    "query": "Which element is NOT customizable in card visualizations?",
-    "response": "The primary data source code"
   },
   {
     "query": "How can navigation options enhance the user experience with card visuals?",
